@@ -1,0 +1,108 @@
+/* gallery.css */
+
+/* ── Masonry Grid ── */
+.masonry-grid {
+  columns: 3 280px; gap: 18px;
+}
+.gallery-item {
+  break-inside: avoid; margin-bottom: 18px;
+  border-radius: var(--radius); overflow: hidden;
+  position: relative; cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition);
+  animation: cardSlideIn 0.5s ease both;
+}
+@keyframes cardSlideIn { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+.gallery-item:hover { transform: scale(0.975); box-shadow: var(--shadow); }
+.gallery-item img {
+  width: 100%; display: block;
+  transition: transform 0.55s cubic-bezier(0.4,0,0.2,1);
+}
+.gallery-item:hover img { transform: scale(1.05); }
+.gallery-hover {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 55%);
+  opacity: 0; transition: opacity var(--transition);
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 20px;
+}
+.gallery-item:hover .gallery-hover { opacity: 1; }
+.gallery-caption {
+  font-family: var(--font-italic); font-style: italic;
+  color: var(--cream); font-size: 0.95rem; margin-bottom: 6px;
+}
+.gallery-cat {
+  font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--gold);
+}
+.gallery-zoom {
+  position: absolute; top: 14px; right: 14px;
+  background: rgba(0,0,0,0.5); backdrop-filter: blur(10px);
+  color: white; width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.9rem; opacity: 0; transition: opacity var(--transition);
+}
+.gallery-item:hover .gallery-zoom { opacity: 1; }
+
+/* ── Lightbox ── */
+.lightbox {
+  position: fixed; inset: 0; z-index: 2000;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s;
+}
+.lightbox.open { opacity: 1; visibility: visible; }
+.lightbox-overlay {
+  position: absolute; inset: 0; background: rgba(0,0,0,0.96);
+  backdrop-filter: blur(8px);
+}
+.lightbox-content {
+  position: relative; z-index: 1;
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  max-width: 90vw; max-height: 92vh;
+  animation: lbIn 0.35s ease;
+}
+@keyframes lbIn { from{opacity:0;transform:scale(0.95)} to{opacity:1;transform:scale(1)} }
+.lightbox-content img {
+  max-width: 88vw; max-height: 80vh;
+  object-fit: contain; border-radius: 12px;
+  box-shadow: 0 16px 64px rgba(0,0,0,0.7);
+}
+.lightbox-caption {
+  font-family: var(--font-italic); font-style: italic;
+  color: rgba(240,230,211,0.85); font-size: 1.05rem; text-align: center;
+}
+.lightbox-counter { color: rgba(200,149,106,0.5); font-size: 0.78rem; letter-spacing: 2px; }
+.lightbox-close {
+  position: fixed; top: 24px; right: 24px; z-index: 2;
+  background: rgba(255,255,255,0.08); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: white; width: 48px; height: 48px; border-radius: 50%;
+  font-size: 1.4rem; display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+}
+.lightbox-close:hover { background: rgba(212,168,83,0.25); color: var(--gold); }
+.lightbox-nav {
+  position: fixed; top: 50%; transform: translateY(-50%); z-index: 2;
+  background: rgba(255,255,255,0.07); backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: white; width: 56px; height: 56px; border-radius: 50%;
+  font-size: 2rem; display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+}
+.lightbox-nav:hover { background: rgba(212,168,83,0.2); color: var(--gold); }
+.lb-prev { left: 20px; }
+.lb-next { right: 20px; }
+
+/* ── Filter ── */
+.filter-bar { display: flex; gap: 10px; flex-wrap: wrap; }
+.filter-btn {
+  background: var(--card-bg); border: 1px solid var(--border);
+  color: var(--text2); padding: 10px 22px; border-radius: 100px;
+  font-size: 0.84rem; font-weight: 500;
+  transition: all var(--transition);
+}
+.filter-btn:hover { border-color: var(--gold); color: var(--gold); }
+.filter-btn.active {
+  background: linear-gradient(135deg, var(--gold), var(--caramel));
+  color: var(--espresso); border-color: transparent; font-weight: 600;
+}

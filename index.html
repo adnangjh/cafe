@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noir & Cream — Artisan Café</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- Navbar + Cart (injected by JS) -->
+  <div id="nav-mount"></div>
+
+  <main>
+    <!-- ── HERO ── -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">✦ Est. 2019 · Single-Origin Coffee</div>
+        <h1>Where Every Sip<br>Tells a <em>Story</em></h1>
+        <p class="hero-tagline">Hand-crafted brews. Soulful food. A place to belong.</p>
+        <div class="hero-ctas">
+          <a href="menu.html" class="btn-primary">Explore Menu</a>
+          <a href="about.html" class="btn-outline">Our Story</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="hero-scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ── STATS ── -->
+    <section class="stats-strip">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-num" data-target="12">0</div>
+          <div class="stat-label">Coffee Origins</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <div class="stat-num" data-target="50000">0</div>
+          <div class="stat-label">Happy Guests</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <div class="stat-num" data-target="8">0</div>
+          <div class="stat-label">Awards Won</div>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <div class="stat-num">4.9★</div>
+          <div class="stat-label">Average Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY US ── -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="text-center reveal">
+          <div class="section-label">Why Choose Us</div>
+          <h2 class="section-title">More Than Just Coffee</h2>
+          <div class="divider center"></div>
+          <p class="section-sub" style="margin:0 auto 60px">We obsess over every detail — the bean, the roast, the pour — because your perfect cup deserves nothing less.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">☕</div>
+            <h3>Single-Origin Beans</h3>
+            <p>We source directly from farms across Ethiopia, Colombia & Guatemala — then roast in-house every week for peak freshness.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon">🥐</div>
+            <h3>Baked Fresh Daily</h3>
+            <p>Our pastries are made from scratch each morning. If it didn't come out of our oven today, it's not on the menu.</p>
+          </div>
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon">🌿</div>
+            <h3>Sustainably Made</h3>
+            <p>From biodegradable packaging to our composting program, every decision we make considers the planet first.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SIGNATURE DRINKS ── -->
+    <section class="section drinks-section">
+      <div class="section-inner">
+        <div class="drinks-header reveal">
+          <div>
+            <div class="section-label">Taste</div>
+            <h2 class="section-title">Crowd <span class="gold">Favourites</span></h2>
+            <div class="divider"></div>
+          </div>
+          <a href="menu.html" class="btn-primary">Full Menu →</a>
+        </div>
+        <div class="drinks-grid" id="featured-menu"></div>
+      </div>
+    </section>
+
+    <!-- ── AMBIANCE BAND ── -->
+    <section class="ambiance-band">
+      <div class="ambiance-overlay"></div>
+      <div class="ambiance-content reveal">
+        <div class="section-label" style="justify-content:center">Experience</div>
+        <h2 class="section-title" style="color:var(--cream);text-align:center">An Atmosphere<br>Like No Other</h2>
+        <p style="color:rgba(240,230,211,0.75);text-align:center;max-width:500px;margin:0 auto 32px;line-height:1.8">Warm lighting, jazz undertones, and the scent of fresh espresso — our café is a sanctuary from the rush of the city.</p>
+        <a href="gallery.html" class="btn-outline">View Gallery →</a>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="text-center reveal" style="margin-bottom:56px">
+          <div class="section-label">Voices</div>
+          <h2 class="section-title">What Our Guests Say</h2>
+          <div class="divider center"></div>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>"The best flat white I've ever had — and I've been to Melbourne three times searching for it. Found it."</p>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=12" alt="Guest"><div><strong>Priya Sharma</strong><span>Food Blogger</span></div></div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-1">
+            <div class="stars">★★★★★</div>
+            <p>"Noir & Cream isn't just a café — it's a ritual. My Saturday mornings are incomplete without their croissant and oat latte."</p>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=33" alt="Guest"><div><strong>James O'Brien</strong><span>Architect</span></div></div>
+          </div>
+          <div class="testimonial-card reveal reveal-delay-2">
+            <div class="stars">★★★★★</div>
+            <p>"The tiramisu alone is worth making a trip. Pair it with the cold brew tonic and you'll understand why this place has a cult following."</p>
+            <div class="testimonial-author"><img src="https://i.pravatar.cc/60?img=47" alt="Guest"><div><strong>Yuki Tanaka</strong><span>Photographer</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA BANNER ── -->
+    <section class="cta-banner reveal">
+      <div class="cta-inner">
+        <div>
+          <h2>Ready for <em class="italic">the perfect cup?</em></h2>
+          <p>Visit us daily from 7am · 42 Roast Lane, Melbourne</p>
+        </div>
+        <a href="contact.html" class="btn-primary">Book a Table</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (injected by JS) -->
+  <div id="footer-mount"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

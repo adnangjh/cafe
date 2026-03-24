@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Noir & Cream</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+  <div id="nav-mount"></div>
+
+  <main>
+    <!-- Page Hero -->
+    <div class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1493770348161-369560ae357d?w=1800&q=80')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <div class="section-label" style="justify-content:center;color:rgba(212,168,83,0.9)">Get in Touch</div>
+        <h1>We'd Love to Hear<br><em>From You</em></h1>
+      </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="contact-layout">
+
+          <!-- Info Side -->
+          <div class="contact-info reveal">
+            <h2>Visit Us</h2>
+            <p>Whether you have a reservation enquiry, a catering request, or simply want to say hello — our team is here for you.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <strong>Address</strong>
+                  <span>42 Roast Lane, Artisan Quarter<br>Melbourne, VIC 3000</span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-icon">🕐</div>
+                <div>
+                  <strong>Opening Hours</strong>
+                  <span>Mon – Fri: 7:00am – 9:00pm<br>Sat – Sun: 8:00am – 10:00pm</span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>+61 3 9123 4567</span>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <div class="contact-icon">✉️</div>
+                <div>
+                  <strong>Email</strong>
+                  <span>hello@noirandcream.com</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-wrap">
+              <iframe
+                title="Noir & Cream Location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3152.0!2d144.9631!3d-37.8136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ4JzQ5LjAiUyAxNDTCsDU3JzQ3LjIiRQ!5e0!3m2!1sen!2sau!4v1234567890"
+                allowfullscreen="" loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Form Side -->
+          <div class="contact-form-wrap reveal reveal-delay-1">
+            <h3>Send a Message</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="name">
+                  <span class="form-error" id="err-name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email">
+                  <span class="form-error" id="err-email"></span>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="">Select a subject…</option>
+                  <option>Reservation Enquiry</option>
+                  <option>Catering & Events</option>
+                  <option>Wholesale Coffee</option>
+                  <option>General Feedback</option>
+                  <option>Other</option>
+                </select>
+                <span class="form-error" id="err-subject"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="+61 4xx xxx xxx">
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help…"></textarea>
+                <span class="form-error" id="err-message"></span>
+                <span class="char-count" id="char-count">0 / 500</span>
+              </div>
+              <button type="submit" class="btn-primary submit-btn">
+                <span class="btn-text">Send Message ✉</span>
+                <span class="btn-loading" style="display:none">Sending…</span>
+              </button>
+              <div class="form-success" id="form-success" style="display:none">
+                ✓ Message sent! We'll be in touch within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section">
+      <div class="section-inner">
+        <div class="text-center reveal" style="margin-bottom:52px">
+          <div class="section-label" style="justify-content:center">FAQs</div>
+          <h2 class="section-title">Common Questions</h2>
+          <div class="divider center"></div>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-item reveal">
+            <button class="faq-btn">Do you take reservations?<span>+</span></button>
+            <div class="faq-answer"><p>Yes! We accept reservations for groups of 4 or more. Walk-ins are welcome for smaller groups during non-peak hours.</p></div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <button class="faq-btn">Do you offer catering?<span>+</span></button>
+            <div class="faq-answer"><p>Absolutely. We offer catering for corporate events, weddings, and private functions. Contact us at least 2 weeks in advance.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-btn">Is there parking nearby?<span>+</span></button>
+            <div class="faq-answer"><p>Yes, there's a public car park 50m from our café on Artisan Lane, with 2-hour free parking on weekdays.</p></div>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <button class="faq-btn">Do you sell your coffee beans?<span>+</span></button>
+            <div class="faq-answer"><p>Yes! Our in-house roasted beans are available for purchase in-store. We also offer a wholesale program for businesses.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Noir & Cream</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/menu.css" />
+</head>
+<body>
+  <div id="nav-mount"></div>
+
+  <main>
+    <!-- Page Hero -->
+    <div class="page-hero">
+      <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1800&q=80')"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="page-hero-content">
+        <div class="section-label" style="justify-content:center;color:rgba(212,168,83,0.9)">Taste</div>
+        <h1>Our Menu</h1>
+        <p>Every item crafted with intention. Every bite, a memory.</p>
+      </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="section">
+      <div class="section-inner">
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal">
+          <button class="filter-btn active" data-cat="all">All Items</button>
+          <button class="filter-btn" data-cat="coffee">☕ Coffee</button>
+          <button class="filter-btn" data-cat="snacks">🥐 Snacks</button>
+          <button class="filter-btn" data-cat="desserts">🍮 Desserts</button>
+          <button class="filter-btn" data-cat="cold">🧊 Cold Drinks</button>
+        </div>
+
+        <!-- Result count -->
+        <p class="result-count reveal" id="result-count">Showing all 12 items</p>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid"></div>
+      </div>
+    </section>
+
+    <!-- Specials Banner -->
+    <section class="specials-banner">
+      <div class="section-inner">
+        <div class="specials-inner reveal">
+          <div class="specials-badge">Today's Special</div>
+          <h2>Free Dessert with <span class="gold">Any Two Coffees</span></h2>
+          <p>Valid Mon – Fri · 2pm – 5pm · Dine-in only</p>
+          <a href="contact.html" class="btn-primary">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-mount"></div>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
